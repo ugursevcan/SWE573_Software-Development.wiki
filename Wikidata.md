@@ -1,1 +1,0 @@
-[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) is free and open knowledge base for the storage of Wikimedia projects such as Wikipedia. Not only humans but also machines can view and manipulate the data. Furthermore, it is available under CCO 1.0 License.
