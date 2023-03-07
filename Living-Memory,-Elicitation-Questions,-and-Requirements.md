@@ -1,7 +1,7 @@
 ## Living Memory
 I remember when I was a child and became obsessed with playing Beyblade. I spent hours practicing and modifying my Beyblade to make it stronger and faster. I would often experiment with different designs and materials to try and give my Beyblade an edge over my opponents.
 
-It was a beautiful summer day, and my friends and I had gathered in the street for a friendly competition. I had been practicing my Beyblade skills for weeks, and I was feeling confident about my chances. Before the tournament, I attached nails around the edge of my beyblade to add weight and increase the impact when it hits an opponent's beyblade. 
+It was a beautiful summer day 2003, and my friends and I had gathered in the street for a friendly competition. I had been practicing my Beyblade skills for weeks, and I was feeling confident about my chances. Before the tournament, I attached nails around the edge of my beyblade to add weight and increase the impact when it hits an opponent's beyblade. 
 
 The tournament began, and I was matched up against some tough opponents. I remember feeling nervous as I stepped up to the Beyblade arena, but as soon as the match started, I felt a surge of excitement and adrenaline. I launched my Beyblade with all my might, and it spun around the arena, knocking my opponent's Beyblade out of the way and coming to a stop in the center of the arena. The crowd erupted in cheers as I realized I had won the match. I felt a rush of pride and excitement as I advanced through the tournament, beating opponent after opponent with my modified Beyblade.
 
