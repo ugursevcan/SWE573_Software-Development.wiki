@@ -22,7 +22,7 @@ That day, I felt like a true champion, and the memory of that victory still brin
 - Would you be interested in participating in a community or forum dedicated to sharing personal stories and experiences?
 
 ## Requirements
-* The user shall be able to edit or delete their shared memories.
+* The app shall allow users to edit or delete their shared memories.
 * The app shall have a feature for filtering memories based on tags, dates, and locations.
 * The app shall allow users to comment on shared memories.
 * The app shall have a reporting system for inappropriate content.
