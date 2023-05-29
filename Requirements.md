@@ -1,4 +1,3 @@
-## Requirements
 * The app shall allow users to edit or delete their shared memories.
 * The app shall have a feature for filtering memories based on tags, dates, and locations.
 * The app shall allow users to comment on shared memories.
