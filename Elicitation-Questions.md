@@ -1,0 +1,11 @@
+## Elicitation Questions
+- What types of personal stories would you be interested in sharing?
+- What motivates you to share your personal stories with others?
+- Would you prefer to share your stories publicly or privately with a select group of people?
+- How important is it for you to have control over who sees your shared memories?
+- Would you like to be able to filter or search for shared memories based on certain criteria (e.g. location, date, tags)?
+- Would you be interested in being able to connect with other users who have shared similar memories or experiences?
+- Would you like to be able to add multimedia (e.g. photos, videos, audio) to your shared memories?
+- How would you like to be notified if someone comments on or likes your shared memory?
+- Would you like to receive recommendations or suggestions for similar shared memories based on your interests or past sharing activity?
+- Would you be interested in participating in a community or forum dedicated to sharing personal stories and experiences?
